@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NPR — Julianna Conley</title>
+  <meta name="description" content="Archive of Julianna Conley's published work for NPR." />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="pwebsite.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+  /* ---- The key layout: thumbnail column + text column ---- */
+    .piece {
+      display: grid;
+      grid-template-columns: 300px 1fr;   /* left = thumbnail, right = text */
+      gap: 1.75rem;
+      align-items: center;                /* vertically centers text next to image */
+      margin-bottom: 2.25rem;
+    }
+ 
+    .thumb {
+      aspect-ratio: 3 / 2;                /* keeps every thumbnail the same shape */
+      background: var(--thumb-bg);        /* shows while the image loads or if missing */
+      overflow: hidden;
+    }
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;                  /* crops to fill the box without stretching */
+      display: block;
+    }
+ 
+    .category {
+      font-family: system-ui, sans-serif;
+      font-size: 0.85rem;
+      color: var(--accent);
+      margin: 0 0 0.2rem;
+    }
+    .category strong { margin-right: 0.35rem; }
+ 
+    .piece h2 {
+      font-size: 1.3rem;
+      line-height: 1.25;
+      margin: 0 0 0.35rem;
+    }
+    .piece h2 a { color: var(--ink); text-decoration: none; }
+    .piece h2 a:hover,
+    .piece h2 a:focus-visible { color: var(--accent); text-decoration: underline; }
+ 
+    .piece p.blurb { margin: 0; color: var(--muted); }
+ 
+    /* Stack on phones: thumbnail on top, text underneath */
+    @media (max-width: 600px) {
+      .piece { grid-template-columns: 1fr; gap: 0.9rem; }
+    }
+  </style>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="navbar" role="navigation" aria-label="Primary">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html">Julianna Conley</a>
+        <ul class="nav-list">
+          <li><a href="index.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="writing.html">Writing</a></li>
+                    <li role="none"><a role="menuitem" href="multimedia.html">Multimedia</a></li>
+          <li><a href="NPR.html" aria-current="page">Editorial Graphics</a></li>
+           <li role="none"><a role="menuitem" href="sample-visualizations.html">Data Visualizations</a></li>
+          <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section class="writing-hero">
+      <h1 class="section-title">Editorial Graphics</h1>
+      <div class="container">
+    
+        
+ <div style="max-width: 670px; margin-left: auto; margin-right: auto;">
+  <p data-pym-loader data-child-src="https://apps.npr.org/datawrapper/0TMul/5/" id="responsive-embed-0TMul">Loading...</p>
+  <script src="https://pym.nprapps.org/npr-pym-loader.v2.min.js"></script> 
+  <p>
+    <a href="https://www.npr.org/2026/10/20/nx-s1-5989636/grocery-prices-eggs-coffee-inflation" target="_blank" class="embed-link">
+      Read full article
+    </a>
+  </p>
+</div>
+  <p style="font-size: 20px;"> As NPR's editorial graphics intern, I create both quick-turn and enterprise graphics, combining visual design, data analysis and front-end web development. For my data visualizations, I code with HTML, CSS and Javascript and use Datawrapper and Adobe Illustrator. My work includes (but is not limited to) annotated line charts, interactive quizzes, toggle lookup tools, stacked bar charts, visual data tables, range plots, mirror bars and hexamaps.<p>
+
+        <h2>Graphics projects</h2>
+        
+
+        <!-- Copy this whole <article> block for each piece you add -->
+       <article class="piece">
+      <div class="thumb">
+        <img src="global_health_quiz.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>Global Health</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news" target="_blank" rel="noopener">Quiz: It's our good news in global health exam! Please, no peeking at your phone!
+
+
+
+
+</a></h2>
+        <p class="blurb"> I worked on the design and development of an interactive quiz. Beyond building the quiz, I also suggested features like an end-of-quiz plug for the desk's newsletter. 
+</p>
+      </div>
+    </article>
+
+          <article class="piece">
+      <div class="thumb">
+        <img src="grandmothers.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>Family</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare" target="_blank" rel="noopener">Women are becoming grandmothers later. What that means for families
+
+
+
+</a></h2>
+        <p class="blurb"> I parsed through dense academic research to find and visualize data relevant to a reporter's story. 
+</p>
+      </div>
+    </article>
+          <article class="piece">
+      <div class="thumb">
+        <img src="midtermanalysis.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>2026 Midterm Elections</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans" target="_blank" rel="noopener">'Monumental' midterm leaves lessons, questions heading into presidential election
+
+
+</a></h2>
+        <p class="blurb"> I used Python to analyze House election results, identifying notable trends, outliers and data points.
+</p>
+      </div>
+    </article>
+     
+          <article class="piece">
+      <div class="thumb">
+        <img src="epsteinlookup.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>Politics</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency" target="_blank" rel="noopener">Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law
+
+</a></h2>
+        <p class="blurb">When an editor mentioned that NPR didn’t have a process for displaying Congressional votes, I coded in D3.js, HTML and CSS to build a look-up tool that filters results from the Senate and House websites. Just a week after its creation, a reporter used the tool in a top-trending story about Congress overriding President Trump’s veto.
+</p>
+      </div>
+    </article>
+     
+          <article class="piece">
+      <div class="thumb">
+        <img src="movieswelove.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>Culture</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/12/17/nx-s1-5929439/best-movies-tv-2026" target="_blank" rel="noopener">The best movies and TV of the year, picked for you by NPR critics
+
+
+
+
+</a></h2>
+        <p class="blurb">I built an interactive graphic, adapting the CSS in NPR's existing template to be compatible with dark mode.
+</p>
+      </div>
+    </article>
+
+          <article class="piece">
+      <div class="thumb">
+        <img src="midtermsskepticism.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>2026 Midterm Elections</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/11/20/nx-s1-6047605/midterm-election-distrust-republicans" target="_blank" rel="noopener">Trump initially accepted the midterm results, but most GOP voters doubt they were fair
+
+
+
+</a></h2>
+        <p class="blurb">For this same-day, quick-turn story, I simplified a chart from a press release to make it reader-friendly and adhering to NPR's style guide.
+</p>
+      </div>
+    </article>
+
+          <article class="piece">
+      <div class="thumb">
+        <img src="midtermhousemajority.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>2026 Midterm Elections</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/11/19/nx-s1-6045916/democrats-midterm-house-majority" target="_blank" rel="noopener">The midterms were the largest win for either party in 50 years
+
+
+</a></h2>
+        <p class="blurb">I analyzed historical data to contextualize the Democrats' midterm wins. One of my charts was picked up by MS NOW.
+</p>
+      </div>
+    </article>
+
+          <article class="piece">
+      <div class="thumb">
+        <img src="iceschools.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>Education</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/11/12/nx-s1-5718547/ice-schools-state-laws-federal-immigration" target="_blank" rel="noopener">At least 23 states considered laws governing ICE and schools this year
+
+</a></h2>
+        <p class="blurb">I created a color-coded hexmap with HTML, CSS and D3.js, visualizing legal proposals around the country. Incorporating partial colors, state outlines and a collapsible table, the bespoke graphic condensed a bevy information into a simple map.
+</p>
+      </div>
+    </article>
+
+          <article class="piece">
+      <div class="thumb">
+        <img src="GenZ.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>2026 Midterm Elections</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/11/08/nx-s1-6032829/gen-z-voters-midterm-elections" target="_blank" rel="noopener">How Gen Z voters helped fuel a blue wave for Democrats
+</a></h2>
+        <p class="blurb">As I watched race results roll in while working election night, I began compiling data on voting trends in key Senate and House contests. When the National Desk reached out for visuals on young voter results, I was able to not only turn around a chart within hours but also pitch and create another graphic comparing young voters to the state.</p>
+      </div>
+    </article>
+
+      <article class="piece">
+      <div class="thumb">
+        <img src="MidtermDemographics_newcrop.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>2026 Midterm Elections</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/11/04/nx-s1-6028080/voter-polls-midterms-demographics" target="_blank" rel="noopener">See how Latinos, young voters and other demographic groups fueled Democrats' big wins
+</a></h2>
+        <p class="blurb">For this story, my colleague and I created graphics in advance of the midterm elections, gathering historical exit polls data and coding graphics in the NPR rig.
+          On the night of the election, I updated the data as new information became available.
+        </p>
+        <p></p>
+        <p class="blurb"> Due to our prep work, the initial story was able to go live on election night. In the days following, we went deeper, ultimately creating five graphics to illustrate voter demographics' swing to the left.  </p>
+      </div>
+    </article>
+
+    <article class="piece">
+      <div class="thumb">
+        <img src="SenateRacestoWatch.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>2026 Midterm Elections</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/10/30/g-s1-149975/2026-midterms-senate-map" target="_blank" rel="noopener">Here are the Senate races to watch ahead of Election Day
+
+
+</a></h2>
+        <p class="blurb">I created a hexamap using CSS, HTML and Javascript to illustrate which state's Senate seats are most likely to flip in the midterm elections. I also edited a graphic in Adobe Illustrator, converting the file to HTML so that the graphic could be embedded responsive to different screen sizes.</p>
+      </div>
+    </article>
+
+     <article class="piece">
+      <div class="thumb">
+        <img src="AIWebsites.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>2026 Midterm Elections</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/10/30/nx-s1-6014548/midterms-chatgpt-local-news-democrats" target="_blank" rel="noopener">Websites pretending to be local news are boosting Democratic candidates
+
+</a></h2>
+        <p class="blurb">I worked with a reporter to determine which data trends best lent themselves to a graphic and made a chart to accompany the story.</p>
+      </div>
+    </article>
+
+    <article class="piece">
+      <div class="thumb">
+        <img src="CostofLiving.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>2026 Midterm Elections</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/10/27/nx-s1-6017479/2026-midterms-npr-poll-democrats-trump-approval" target="_blank" rel="noopener">Democrats still poised to make gains, but poll shows warning signs for just how many
+
+
+</a></h2>
+        <p class="blurb">Reading through poll results, I determined how to best represent Americans' responses to different questions. For this story, I created a range plot, stacked bar chart, table and mirror bars.</p>
+      </div>
+    </article>
+        
+    <article class="piece">
+      <div class="thumb">
+        <img src="RepublicanSpending.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>2026 Midterm Elections</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/10/26/nx-s1-6008167/republican-redistricting-midterms-competitive-map" target="_blank" rel="noopener">Republicans are spending millions and still may not win districts drawn to favor them
+
+
+</a></h2>
+        <p class="blurb">For this quick-turn assignment, I created a table that made dense information easily digestible through color coding and in-cell bar charts.  </p>
+      </div>
+    </article>
+
+     <article class="piece">
+      <div class="thumb">
+        <img src="SpecialEducation.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>Education</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/10/26/nx-s1-6000653/special-education-teacher-shortage" target="_blank" rel="noopener">Special education teachers share the myths and realities of their job
+
+</a></h2>
+        <p class="blurb">I read through a dense, massive dataset, advising a reporting team on how to make sense of public data and the survey's methodology. I also coded a stacked bar chart using HTML, CSS and Javascript. </p>
+      </div>
+    </article>
+
+    <article class="piece">
+      <div class="thumb">
+        <img src="EggPrices.png" alt="Thumbnail for Piece One" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <p class="category"><strong>Business</strong> NPR</p>
+        <h2><a href="https://www.npr.org/2026/10/20/nx-s1-5989636/grocery-prices-eggs-coffee-inflation" target="_blank" rel="noopener">Why these 5 everyday items fluctuate in price at the grocery store
+
+
+</a></h2>
+        <p class="blurb">For an "Only on NPR" story, I created an interactive grid of small multiples line charts with icons. I also created six line charts, annotating key dates and highlighting trends in the data.</p>
+      </div>
+    </article>
+
+    <div class="container center">
+      <a class="btn-secondary" href="index.html">Back to Homepage</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year2"></span> Julianna Conley. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+
+  <script src="pwebsites.js"></script>
+</body>
+</html>
